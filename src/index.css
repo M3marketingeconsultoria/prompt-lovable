@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html { scroll-behavior: smooth; }
+body { @apply bg-rose-claro text-tinta font-sans antialiased; }
+.btn { @apply inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-medium tracking-wide transition; }
+.btn-primary { @apply btn bg-vinho text-white hover:bg-vinho-escuro shadow-lg shadow-vinho/20; }
+.btn-outline { @apply btn border border-vinho text-vinho hover:bg-vinho hover:text-white; }
+.eyebrow { @apply text-xs uppercase tracking-[0.3em] text-dourado font-medium; }
+.titulo { @apply font-serif text-4xl md:text-5xl text-vinho leading-tight; }
